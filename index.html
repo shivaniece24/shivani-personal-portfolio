@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shivani Patil — Engineering student and aspiring web developer.">
+  <title>Shivani Patil | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">SP<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li><li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li><li><a class="nav-contact" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Engineering student · Aspiring developer</p>
+        <h1>Hello, I'm <span>Shivani Patil.</span></h1>
+        <p class="hero-text">I enjoy turning ideas into clean, responsive and user-friendly web experiences. I'm learning, building and growing one project at a time.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-note"><span>Based in</span> Bengaluru, India</div>
+      </div>
+      <div class="hero-art" aria-label="Decorative portfolio illustration">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-card"><span class="art-symbol">✳</span><p>Curious mind.<br><strong>Creative builds.</strong></p><span class="art-tag">HTML · CSS · JS</span></div>
+        <span class="spark spark-one">✦</span><span class="spark spark-two">✧</span>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="about">
+      <div class="container narrow">
+        <p class="eyebrow">01 / About me</p>
+        <h2>A little about <span>who I am.</span></h2>
+        <p class="section-lead">I'm Shivani, an Electronics and Communication Engineering student at CMR Institute of Technology. I’m interested in web development and enjoy creating practical projects that combine thoughtful design with useful functionality.</p>
+        <div class="about-facts">
+          <div><span class="fact-number">ECE</span><span class="fact-label">Engineering branch</span></div>
+          <div><span class="fact-number">5th</span><span class="fact-label">Semester</span></div>
+          <div><span class="fact-number">Web</span><span class="fact-label">Development interest</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <p class="eyebrow">02 / Education</p>
+      <h2>My learning <span>journey.</span></h2>
+      <article class="timeline-card">
+        <div class="timeline-mark"></div>
+        <div><p class="card-kicker">Currently pursuing</p><h3>Bachelor of Engineering — Electronics & Communication</h3>
+        <p>CMR Institute of Technology (CMRIT), Bengaluru</p><p class="muted">5th Semester · Update expected graduation year before publishing.</p></div>
+      </article>
+    </section>
+
+    <section class="section section-soft" id="skills">
+      <div class="container">
+        <p class="eyebrow">03 / Technical skills</p><h2>Tools I like <span>working with.</span></h2>
+        <p class="section-lead">These are the technologies I’m learning and using in my projects.</p>
+        <div class="skills-grid">
+          <div class="skill"><span class="skill-icon">5</span><div><h3>HTML5</h3><p>Semantic page structure</p></div></div>
+          <div class="skill"><span class="skill-icon">✳</span><div><h3>CSS3</h3><p>Layouts and responsive styling</p></div></div>
+          <div class="skill"><span class="skill-icon">JS</span><div><h3>JavaScript</h3><p>Interactive web experiences</p></div></div>
+          <div class="skill"><span class="skill-icon">Py</span><div><h3>Python / Django</h3><p>Backend and web application basics</p></div></div>
+          <div class="skill"><span class="skill-icon">⌘</span><div><h3>Git & GitHub</h3><p>Version control and collaboration</p></div></div>
+          <div class="skill"><span class="skill-icon">◎</span><div><h3>Responsive design</h3><p>Mobile-first user interfaces</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <p class="eyebrow">04 / Selected projects</p><h2>Things I've <span>worked on.</span></h2>
+      <div class="projects-grid">
+        <article class="project-card"><div class="project-top travel">✈</div><div class="project-body"><p class="card-kicker">Web application</p><h3>Wanderly — Travel Planner</h3><p>A travel-planning website concept designed to help users explore and organize trip information in one place.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Django</span></div></div></article>
+        <article class="project-card"><div class="project-top hydro">♧</div><div class="project-body"><p class="card-kicker">IoT concept</p><h3>Hydroponic Monitoring System</h3><p>A project concept using humidity and temperature sensors to support monitoring in a hydroponic growing setup.</p><div class="tags"><span>IoT</span><span>Sensors</span><span>Monitoring</span></div></div></article>
+      </div>
+      <p class="project-note">Add GitHub repository links to each project card when your repositories are ready.</p>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-wrap">
+        <div><p class="eyebrow">05 / Contact</p><h2>Let's create something <span>great.</span></h2><p class="section-lead">Have an opportunity, idea or project in mind? I'd be happy to connect.</p></div>
+        <div class="contact-card">
+          <p><span>Email</span><a href="mailto:your.email@example.com">your.email@example.com</a></p>
+          <p><span>LinkedIn</span><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">Add your LinkedIn profile ↗</a></p>
+          <p><span>GitHub</span><a href="https://github.com/" target="_blank" rel="noreferrer">Add your GitHub profile ↗</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><a class="logo" href="#home">SP<span>.</span></a><p>Designed & built by Shivani Patil · <span id="year"></span></p><a href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
